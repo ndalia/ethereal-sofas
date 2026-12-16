@@ -32,7 +32,7 @@
         else {
             let params = new FormData(id("loyalty-form"));
             try {
-                let resp = await fetch("/loyal", { method : "POST", body : params });
+                let resp = await (window.storeFetch || fetch)("/loyal", { method : "POST", body : params });
                 checkStatus(resp);
                 resp = await resp.text();
                 let p = gen("p");

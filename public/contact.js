@@ -30,7 +30,7 @@
         else {
             let params = new FormData(id("cs-form"));
             try {
-                let resp = await fetch("/feedback", { method : "POST", body : params });
+                let resp = await (window.storeFetch || fetch)("/feedback", { method : "POST", body : params });
                 checkStatus(resp);
                 resp = await resp.text();
                 let p = gen("p");

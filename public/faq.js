@@ -23,7 +23,7 @@
         }
         let url = "/faq"; 
         try {
-            let resp = await fetch(url);
+            let resp = await (window.storeFetch || fetch)(url);
             resp = checkStatus(resp);
             const data = await resp.json();
             for (let i = 0; i < data.length; i++) {

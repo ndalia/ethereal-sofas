@@ -22,7 +22,7 @@
             display.removeChild(display.firstChild);
         }
         try {
-            let resp = await fetch("/cart");
+            let resp = await (window.storeFetch || fetch)("/cart");
             checkStatus(resp);
             const data = await resp.json();
             if (Object.keys(data).length === 0) {
@@ -53,7 +53,7 @@
     async function getProductImage(productName) {
         let url = "/product?product_name=" + productName; 
         try {
-            let resp = await fetch(url);
+            let resp = await (window.storeFetch || fetch)(url);
             resp = checkStatus(resp);
             let img = gen("img");
             const data = await resp.json();
@@ -80,7 +80,7 @@
         let params = new FormData();
         params.append("product_name", productName);
         try {
-            let resp = await fetch("/removeCart", { method : "POST", body : params });
+            let resp = await (window.storeFetch || fetch)("/removeCart", { method : "POST", body : params });
             checkStatus(resp);
             resp = await resp.text();
             let p = gen("p");

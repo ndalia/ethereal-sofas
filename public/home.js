@@ -41,7 +41,7 @@
         }
         let url = "/all"; 
         try {
-            let resp = await fetch(url);
+            let resp = await (window.storeFetch || fetch)(url);
             resp = checkStatus(resp);
             const data = await resp.json();
             for (let key in data) {
@@ -71,7 +71,7 @@
         }
         let url = "/category?color=" + category; 
         try {
-            let resp = await fetch(url);
+            let resp = await (window.storeFetch || fetch)(url);
             resp = checkStatus(resp);
             const data = await resp.json();
             for (let key in data) {
@@ -101,7 +101,7 @@
         }
         let url = "/product?product_name=" + productName; 
         try {
-            let resp = await fetch(url);
+            let resp = await (window.storeFetch || fetch)(url);
             resp = checkStatus(resp);
             const data = await resp.json();
             for (let key in data) {
@@ -170,7 +170,7 @@
         let params = new FormData();
         params.append("product_name", productName);
         try {
-            let resp = await fetch("/addCart", { method : "POST", body : params });
+            let resp = await (window.storeFetch || fetch)("/addCart", { method : "POST", body : params });
             checkStatus(resp);
             resp = await resp.text();
             let p = gen("p");
