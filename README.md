@@ -2,6 +2,8 @@
 
 A furniture storefront built for **Caltech CS 132, Web Development (Spring 2022)**. Browse 15 products, filter by color, open product details, edit a cart, read the FAQ, and try the feedback and loyalty forms.
 
+![Ethereal Sofas catalog](docs/storefront.png)
+
 ## Run locally
 
 With Node.js 20 or newer:
