@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- 
+    Author: Neha Dalia
+    CS 132 Spring 2022
+    Date: 6/7/2022
+
+    This is the index.html for an e-commerce site for purchasing sofas
+    for a company named Ethereal Sofas.
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="helpers.js"></script>
+    <script defer src="home.js"></script>
+    <title>Home</title>
+</head>
+<body>
+    <header>
+        <h1>Ethereal Sofas</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Customer Service</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div id="main-view">
+            <section id="intro">
+                Welcome to Ethereal
+            </section>
+            <section id="options">
+                <h2>Sofas</h2>
+                <fieldset>
+                    <legend>Colors</legend>
+                    <div>
+                        <label><input type="radio" name="category" id="all" value="all" checked/>All</label>
+                        <label><input type="radio" name="category" id="beige" value="beige" />Beige</label>
+                        <label><input type="radio" name="category" id="blue" value="blue" />Blue</label>
+                        <label><input type="radio" name="category" id="gray" value="gray" />Gray</label>
+                    </div>
+                </fieldset>
+            </section>
+            <section id="products"></section>
+        </div>
+        <div id="product-view" class="hidden">
+        </div>
+    </main>
+    <footer>
+        <a href="loyalty.html">Join Ethereal's Customer Loyalty Program</a>
+        <a href="citations.html">Citations</a>
+    </footer>
+</body>
+</html>

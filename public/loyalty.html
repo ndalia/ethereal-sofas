@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- 
+    Author: Neha Dalia
+    CS 132 Spring 2022
+    Date: 6/7/2022
+
+    This is the loyalty.html site to join the loyal customer's program.
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="helpers.js"></script>
+    <script defer src="loyalty.js"></script>
+    <title>Join Our Loyalty Program!</title>
+</head>
+<body>
+    <header>
+        <h1>Ethereal Sofas</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Customer Service</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Input your personal information to join our loyalty program:</h2>
+        <form id="loyalty-form">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+            <label for="email">Email Address:</label><br>
+            <input type="text" id="email" name="email" required><br>
+            <label for="phone">Phone Number:</label><br>
+            <input type="text" id="phone" name="phone" required><br>
+            <label for="age">Age:</label><br>
+            <input type="text" id="age" name="age" required>
+        </form>
+        <button id="submit-loyalty">Submit</button>
+        <div id="result-display"></div>
+    </main>
+    <footer>
+        <a href="loyalty.html">Join Ethereal's Customer Loyalty Program</a>
+        <a href="citations.html">Citations</a>
+    </footer>
+</body>
+</html>
