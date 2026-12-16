@@ -1,0 +1,107 @@
+/*
+ * Author: Neha Dalia
+ * CS 132 Spring 2022
+ * Date: 6/7/2022
+ *
+ * This is the styles.css file for the Ethereal Sofas website. It is used 
+ * by all of the pages for this website and it gives the website
+ * a beige, sleek look with consistent formatting.
+ */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #bcb8b1;
+}
+
+main, header > h1, footer, #options, #product-view {
+  display: flex;
+  justify-content: space-between;
+}
+
+main, #product-view {
+  flex-direction: column;
+}
+
+nav {
+    box-shadow: 0px 6px #636363;
+}
+
+nav > ul, h1, body {
+  margin: 0;
+}
+
+nav > ul, main, main > section, button, #intro {
+  padding: 10px;
+}
+
+header > nav {
+  background-color: #463f3a;
+}
+
+nav > ul > li {
+  display: inline;
+  margin-left: 15px;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+header, footer, footer > a, main > * {
+  color: #463f3a;
+}
+
+nav > ul > li > a {
+  color: #8a817c;
+}
+
+header > h1, footer {
+  height: 45px;
+  align-items: center;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+h1, h2 {
+  font-weight: normal;
+}
+
+footer > h1 {
+  font-size: 12pt;
+}
+
+#intro {
+    background-color: #8a817c;
+    text-align: center;
+    font-size: 32pt;
+}
+
+#main-view img {
+    border: #8a817c 7pt solid;
+    border-radius: 0.2em;
+    margin: 5pt;
+}
+
+#product-view img {
+    width: 500px;
+}
+
+button {
+    background-color: #4a5759;
+    border-color: #5c6b73;
+    color: #bcb8b1;
+    font-size: 14pt;
+    margin: 10pt;
+}
+
+.hidden, .hidden > * {
+  display: none;
+}
+
+input:required {
+  border: 1px dashed red;
+}
+
+#cart img, #main-view img {
+  width: 300px;
+}

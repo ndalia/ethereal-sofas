@@ -1,0 +1,22 @@
+[
+    {
+        "question" : "Where does Ethereal ship to?", 
+        "answer" : "Ethereal ships to just the USA currently."
+    },
+    {
+        "question" : "How long does it take for a product to arrive from Ethereal once I have purchased it?", 
+        "answer" : "It should take about 1-2 weeks. We pride ourselves on getting our products to our customers as soon as we can."
+    },
+    {
+        "question" : "What do I do if my sofa arrived damaged?", 
+        "answer" : "Contact our customer service at 123-456-7890."
+    },
+    {
+        "question" : "How much does shipping cost?", 
+        "answer" : "Shipping is $50 per item and includes installing the furniture."
+    },
+    {
+        "question" : "Does Ethereal have sales?", 
+        "answer" : "The only sale Ethereal has is an annual sale in mid-July."
+    }
+]
